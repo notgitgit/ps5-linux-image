@@ -9,7 +9,7 @@ KERNEL_SRC=""
 CLEAN=false
 IMG_SIZE=12000
 KERNEL_ONLY=false
-PATCHES_REF="kernel-7.3.3-768f934"
+PATCHES_REF="kernel-7.3.3-da36fbe"
 
 MULTI_DISTROS="ubuntu2604 arch cachyos"
 
